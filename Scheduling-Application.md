@@ -1,4 +1,4 @@
-Our scheduling application will be built with small businesses and their employees in mind. The idea is to create a scheduling system that allows employees to log in and view a calendar with their work schedule on it. The system will have interfaces for two types of users:
+Our employee scheduling application will be built with small business owners/managers and their employees in mind. Employees will have the ability to log in and create their work schedule. The will be able to view a calendar with their work schedule on it. Administrators will also have a panel to add/update/delete users in addition to other administrative tasks.
 
 ## **Administrators**
 **Features**
@@ -10,6 +10,7 @@ Our scheduling application will be built with small businesses and their employe
 
 ## **Employees**
 **Features**
-* View of their respective schedules
+* View/Edit their respective schedules
 * View of their accumulated sick time (state dependent)
+* Request time off or other leave of absences
 * SMS approval/disapproval when time off is requested
