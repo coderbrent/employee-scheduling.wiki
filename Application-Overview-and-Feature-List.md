@@ -1,5 +1,5 @@
 # Objective
-Our employee scheduling application will be built with small business owners/managers and their employees in mind. Employees will have the ability to log in and create their work schedule. The will be able to view a calendar with their work schedule on it. Administrators will also have a panel to add/update/delete users in addition to other administrative tasks.
+Our employee scheduling application will be built with small business owners/managers and their employees in mind. The idea will be to simplify scheduling communication between employees and their managers, while also keeping track of important data that can be useful for management to have.
 
 ## **Administrators**
 **Features**
