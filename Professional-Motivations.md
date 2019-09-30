@@ -1,4 +1,4 @@
-Though this project is being created as a solution for small businesses, our primary target is to build on skills my colleague and I learned in our code bootcamp. While we've worked on a few projects together to date, it is my belief that our bootcamp curriculum was first and foremost meant to teach us to "code" - not necessarily to write structured, clean, and testable 'production-grade' code.
+Though this project is being created as a solution for small businesses, our primary target is to build on skills my colleague and I learned in our code bootcamp. While we've worked on a few projects together to date, it is my belief that our bootcamp curriculum was first and foremost meant to teach us to "code", ie. syntax, language quirks, theory, etc. - not necessarily to write structured, clean, and testable 'production-grade' code.
 
 Therefore, it is my hope that we may cut our teeth on these areas during this project. Below, I've compiled a short list of areas that I want to drive our work in this project towards:
 
