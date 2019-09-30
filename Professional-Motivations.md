@@ -5,7 +5,7 @@ Below, I've compiled a short list of areas that I want to drive our work in this
 * Ensure cohesive, DRY, maintainable, well documented and well formatted code.
 * A well thought out file structure.
 * A component tree that follows and sticks to React best practices.
-* A general exercise in development best practices as that relates to version control and other areas of professional web development.
+* A general exercise in development best practices as it relates to version control and other areas of professional web development.
 * A thoughtful discussion on the UI/UX portion of the project to design a 'useable' solution with the end-user as a constant focus throughout development.
 
 It is my belief that following these guidelines while working on this project will ultimately help us evolve into more professional and "hire-able" developers.
